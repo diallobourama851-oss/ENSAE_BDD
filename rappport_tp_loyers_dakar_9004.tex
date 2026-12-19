@@ -1,0 +1,155 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,array,multirow,xcolor,geometry}
+\geometry{margin=1.55cm}
+\definecolor{head}{HTML}{E8EDF3}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\fichetable}{\begin{tabular}{|>{\centering\arraybackslash}p{1.65cm}|>{\raggedright\arraybackslash}p{6.35cm}|>{\raggedright\arraybackslash}p{8.5cm}|}\hline
+\rowcolor{head}\textbf{Question}&\textbf{Élément demandé}&\textbf{Votre réponse}\\\hline}
+\usepackage{colortbl}
+\begin{document}
+{\Large\bfseries Fiche de réponses}\par\medskip
+\begin{tabular}{|p{8.3cm}|p{8.6cm}|}\hline
+\rowcolor{head}\textbf{Étudiant(e)}&\textbf{Informations}\\\hline
+Nom et prénom&DIALLO Bourama\\\hline
+Numéro TP (4 chiffres, donné par l’enseignant)&9004\\\hline
+\end{tabular}\par\medskip
+{\small Montants en FCFA, arrondis au millier. Scores à trois décimales.}\par\smallskip
+\fichetable
+\multirow{4}{*}{\textbf{Q1}} & Dimensions du fichier & 5 000 lignes × 24 colonnes\\
+\cline{2-3}
+ & Dimensions de l’échantillon & 4 000 lignes × 24 colonnes\\
+\cline{2-3}
+ & Premier id\_annonce & DK-53108\\
+\cline{2-3}
+ & Somme de nb\_pieces & 12 809\\
+\hline
+\multirow{6}{*}{\textbf{Q2}} & surface\_m2 & 135\\
+\cline{2-3}
+ & nb\_sdb & 142\\
+\cline{2-3}
+ & meuble & 78\\
+\cline{2-3}
+ & nb\_clim & 175\\
+\cline{2-3}
+ & dist\_mer\_km & 65\\
+\cline{2-3}
+ & caution\_fcfa & 324\\
+\hline
+\multirow{3}{*}{\textbf{Q3}} & DK-29429 — loyer\_kfcfa & 1 860 000 kFCFA (1 860 000 000 FCFA)\\
+\cline{2-3}
+ & DK-91865 — surface\_m2 & 3 490 m²\\
+\cline{2-3}
+ & DK-18625 — annee\_construction & 9999\\
+\hline
+\multirow{2}{*}{\textbf{Q4}} & Avant correction (22 libellés) & Pikine, Parcelles Assainies, Guédiawaye, Mermoz, Yoff, Grand Yoff, Plateau, Ouakam, Keur Massar, Liberté, Sacré-Cœur, Rufisque, Almadies, Point E, Ngor, Fann, Diamniadio, Guediawaye, Sacre Coeur, Parcelles Ass., P.A., SACRE-COEUR\\
+\cline{2-3}
+ & Après correction (17 libellés) & Parcelles Assainies, Pikine, Guédiawaye, Mermoz, Sacré-Cœur, Yoff, Grand Yoff, Plateau, Ouakam, Keur Massar, Liberté, Rufisque, Almadies, Point E, Ngor, Fann, Diamniadio\\
+\hline
+\end{tabular}
+\newpage
+{\large\bfseries Fiche de réponses -- suite}\par\medskip
+\fichetable
+\multirow{9}{*}{\textbf{Q5}} & Unité du loyer & Millier de FCFA (kFCFA)\\
+\cline{2-3}
+ & Médiane avant correction & 300\,000 FCFA\\
+\cline{2-3}
+ & Moyenne avant correction & 1\,751\,000 FCFA\\
+\cline{2-3}
+ & Médiane après correction & 300\,000 FCFA\\
+\cline{2-3}
+ & Moyenne après correction & 531\,000 FCFA\\
+\cline{2-3}
+ & Logement le plus cher — id\_annonce & DK-91865\\
+\cline{2-3}
+ & Quartier & Almadies\\
+\cline{2-3}
+ & Type de bien & VIL\\
+\cline{2-3}
+ & Loyer maximal après correction & 6\,220\,000 FCFA\\
+\hline
+\multirow{3}{*}{\textbf{Q6}} & Colonne non décrite & caution\_fcfa\\
+\cline{2-3}
+ & Valeurs du rapport & 2 ou 3\\
+\cline{2-3}
+ & Gardée dans le modèle principal ? & Non\\
+\hline
+\multirow{4}{*}{\textbf{Q7}} & Médiane — etat\_code = 1 & 328\,000 FCFA\\
+\cline{2-3}
+ & Médiane — etat\_code = 2 & 320\,000 FCFA\\
+\cline{2-3}
+ & Médiane — etat\_code = 3 & 225\,000 FCFA\\
+\cline{2-3}
+ & Code du meilleur état & 1\\
+\hline
+\multirow{2}{*}{\textbf{Q8}} & Nombre de lignes concernées & 30\\
+\cline{2-3}
+ & Quartier & Keur Massar\\
+\hline
+\multirow{4}{*}{\textbf{Q11}} & Taille apprentissage & 3 200\\
+\cline{2-3}
+ & Taille test & 800\\
+\cline{2-3}
+ & Premier id\_annonce du test & DK-94188\\
+\cline{2-3}
+ & Loyer moyen du test & 528\,000 FCFA\\
+\hline
+\end{tabular}
+\newpage
+{\large\bfseries Fiche de réponses -- suite}\par\medskip
+\fichetable
+\multirow{3}{*}{\textbf{Q12}} & R² & 0,798\\
+\cline{2-3}
+ & RMSE & 342\,000 FCFA\\
+\cline{2-3}
+ & MAE & 196\,000 FCFA\\
+\hline
+\multirow{6}{*}{\textbf{Q13}} & nb\_pieces & 74\,000 FCFA\\
+\cline{2-3}
+ & nb\_chambres & -16\,000 FCFA\\
+\cline{2-3}
+ & dist\_centre\_km & 89\,000 FCFA\\
+\cline{2-3}
+ & temps\_trajet\_centre\_min & 14\,000 FCFA\\
+\cline{2-3}
+ & Corrélation nb\_pieces / nb\_chambres & 0,968\\
+\cline{2-3}
+ & Corrélation dist\_centre\_km / temps\_trajet\_centre\_min & 0,976\\
+\hline
+\multirow{1}{*}{\textbf{Q14}} & R² avec caution\_fcfa & 0,909\\
+\hline
+\multirow{3}{*}{\textbf{Q15}} & Alpha Ridge & 0,1\\
+\cline{2-3}
+ & R² & 0,798\\
+\cline{2-3}
+ & RMSE & 342\,000 FCFA\\
+\hline
+\multirow{4}{*}{\textbf{Q16}} & nb\_pieces & 38\,000 FCFA\\
+\cline{2-3}
+ & nb\_chambres & 18\,000 FCFA\\
+\cline{2-3}
+ & dist\_centre\_km & 10\,000 FCFA\\
+\cline{2-3}
+ & temps\_trajet\_centre\_min & 5\,000 FCFA\\
+\hline
+\multirow{3}{*}{\textbf{Q17}} & Alpha Lasso & 0,1\\
+\cline{2-3}
+ & R² & 0,798\\
+\cline{2-3}
+ & RMSE & 342\,000 FCFA\\
+\hline
+\multirow{2}{*}{\textbf{Q18}} & Nombre de coefficients nuls & 10\\
+\cline{2-3}
+ & Variables correspondantes & nb\_pieces, etage, ascenseur, parking, dist\_centre\_km, temps\_trajet\_centre\_min, nb\_photos, agence\_Dakar Prestige, agence\_Particulier, agence\_Teranga Immo\\
+\hline
+\multirow{3}{*}{\textbf{Q20}} & Régression linéaire & 725\,000 FCFA\\
+\cline{2-3}
+ & Ridge (alpha = 0,1) & 725\,000 FCFA\\
+\cline{2-3}
+ & Lasso (alpha = 0,1) & 726\,000 FCFA\\
+\hline
+\end{tabular}
+\end{document}
